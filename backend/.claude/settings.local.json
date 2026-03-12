@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build:*)",
+      "Read(//usr/local/go/bin/**)",
+      "Read(//snap/bin/**)",
+      "Bash(export:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "kobetsuMCP"
+  ]
+}
